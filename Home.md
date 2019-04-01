@@ -5,7 +5,16 @@ Este projeto visa a implementação da estrutura Léxica, Sintática e Semântic
 # Requisitos da Linguagem
 
 Utilizaremos como base algumas palavras reservadas de linguagens previamente conhecidas, sendo elas: Portugol, C e Java. 
+
 Exemplo de código:
-![](https://imgur.com/LktJBez)
+```
+inteiro[10]: vetor                  
+inteiro: i                         
+
+início
+    para i->0 até i->10 faça passo 1 
+        tela vetor[i]                
+fim
+```
 # Parte 1
 Analisador Léxico (24/04)
