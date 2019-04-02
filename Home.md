@@ -12,7 +12,7 @@ inteiro<10>: vetor!
 inteiro: i!                         
 
 início
-    para i de 0 até 10 faça passo 1 
+    para i>0 até i>10 faça passo 1 
         tela vetor<i>!                
 fim
 ```
@@ -34,6 +34,32 @@ fim
          
        **ABC<Quantidade_de_Elementos_do_Vetor>** - para representar um vetor de caracteres. Onde, dentro do <> deve ser 
          especificada a quantidade de elementos
+
+
+ 2. Palavras e Símbolos Reservados 
+
+    **!** - indica final de linha
+
+    **:** - indica a declaração de uma variável
+
+    **para..até..faça..passo** - indica uma estrutura de repetição
+    
+    **}** - símbolo de atribuição
+    
+    **' + ', ' - ', ' * ', ' / '** - símbolos aritméticos de adição, subtração, multiplicação e divisão, respectivamente
+
+    **=** - símbolo relacional de igualdade
+    
+    **#** símbolo relacional de diferente
+
+    **)** - símbolo relacional de maior que
+
+    **(** - símbolo relacional de menor que
+
+    **=)** - símbolo relacional de maior ou igual
+
+    **=(** - símbolo relacional de menor ou igual
+    
 
 # Parte 1
 Analisador Léxico (24/04)
