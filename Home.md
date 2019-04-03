@@ -12,7 +12,7 @@ inteiro<10>: vetor!
 inteiro: i!                         
 
 início
-    para i>0 até i>10 faça passo 1 
+    para i~0 até i~10 faça passo 1 
         tela vetor<i>!                
 fim
 ```
@@ -44,9 +44,9 @@ fim
 
     **para..até..faça..passo** - indica uma estrutura de repetição
     
-    **}** - símbolo de atribuição
+    **~** - símbolo de atribuição
     
-    **' + ', ' - ', ' * ', ' / '** - símbolos aritméticos de adição, subtração, multiplicação e divisão, respectivamente
+    **+ , - , * , /** - símbolos aritméticos de adição, subtração, multiplicação e divisão, respectivamente
 
     **=** - símbolo relacional de igualdade
     
